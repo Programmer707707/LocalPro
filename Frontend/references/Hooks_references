@@ -1,0 +1,12 @@
+useState - https://react.dev/reference/react/useState
+useEffect - https://react.dev/reference/react/useEffect
+useMemo - https://react.dev/reference/react/useMemo
+useRef - https://react.dev/reference/react/useRef
+useContext - https://react.dev/reference/react/useContext
+useCallback - https://react.dev/reference/react/useCallback
+useNavigate - https://reactrouter.com/api/hooks/useNavigate
+useParams - https://reactrouter.com/api/hooks/useParams
+useSearchParams - https://reactrouter.com/api/hooks/useSearchParams
+useQuery - https://tanstack.com/query/latest/docs/framework/react/guides/queries
+useMutation - https://tanstack.com/query/latest/docs/framework/react/guides/mutations
+useQueryClient - https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation

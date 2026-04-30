@@ -1,0 +1,17 @@
+FastAPI tutorial - https://fastapi.tiangolo.com/tutorial/
+FastAPI reference - https://fastapi.tiangolo.com/reference/
+FastAPI APIRouter - https://fastapi.tiangolo.com/tutorial/bigger-applications/
+FastAPI dependencies - https://fastapi.tiangolo.com/tutorial/dependencies/
+FastAPI security - https://fastapi.tiangolo.com/tutorial/security/
+SQLAlchemy quickstart - https://docs.sqlalchemy.org/en/20/orm/quickstart.html
+SQLAlchemy ORM docs - https://docs.sqlalchemy.org/en/20/orm/
+SQLAlchemy session - https://docs.sqlalchemy.org/en/20/orm/session.html
+SQLAlchemy relationships - https://docs.sqlalchemy.org/en/20/orm/basic_relationships.html
+Pydantic models - https://docs.pydantic.dev/latest/concepts/models/
+Pydantic fields - https://docs.pydantic.dev/latest/concepts/fields/
+Pydantic validators - https://docs.pydantic.dev/latest/concepts/validators/
+Alembic tutorial - https://alembic.sqlalchemy.org/en/latest/tutorial.html
+Starlette middleware - https://www.starlette.io/middleware/
+Uvicorn settings - https://www.uvicorn.org/settings/
+JWT python-jose - https://python-jose.readthedocs.io/en/latest/jwt/
+Pytest - https://docs.pytest.org/en/stable/
